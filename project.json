@@ -1,0 +1,23 @@
+{
+  "overview": "A public investment marketing website showcasing 7 tiered investment plans starting from 600 PKR, with EasyPaisa deposit/withdrawal instructions and WhatsApp support.",
+  "features": [
+    "7 tiered investment plans from 600 PKR",
+    "EasyPaisa deposit instructions with account number",
+    "EasyPaisa & JazzCash withdrawal options",
+    "WhatsApp support contact button",
+    "Mobile-responsive design",
+    "How It Works section",
+    "Footer with disclaimer"
+  ],
+  "category": "finance",
+  "tags": [
+    "investment",
+    "finance",
+    "pakistan",
+    "easypaisa",
+    "jazzcash",
+    "plans",
+    "marketing"
+  ],
+  "last_updated": "2026-04-25T05:00:03.866Z"
+}
